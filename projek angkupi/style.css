@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.menu-grid div {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.menu-grid img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+button {
+    padding: 8px 12px;
+    background: #008cff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #006fd1;
+}
+
+input {
+    padding: 8px;
+    width: 150px;
+    margin-top: 10px;
+}
